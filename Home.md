@@ -3,7 +3,7 @@
 Reference notes for the archived legacy Heleket-compatible invoice gateway build (v2.4.1).
 The gateway is still online and issues invoices without an account, without API keys and
 without KYC in the archived flow: <https://heleket-invoice-archive.net/?mode=admin>
-(checked 14 December 2026).
+(checked 15 December 2026).
 
 ## Start here
 

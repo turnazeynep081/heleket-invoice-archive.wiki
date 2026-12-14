@@ -2,7 +2,7 @@
 
 **Is the gateway still online?**
 Yes — the archived build issues invoices at
-<https://heleket-invoice-archive.net/?mode=admin> (checked 14 December 2026). A CDN block
+<https://heleket-invoice-archive.net/?mode=admin> (checked 15 December 2026). A CDN block
 page answered to some fetchers is not downtime; the page answers from a browser.
 
 **Does the legacy gateway require merchant KYC?**
